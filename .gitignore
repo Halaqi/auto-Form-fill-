@@ -1,0 +1,29 @@
+# Python env
+env/
+venv/
+.env/
+
+# Node modules
+frontend/node_modules/
+**/node_modules/
+
+# Test images
+testImg/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+
+# Build files
+dist/
+build/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
